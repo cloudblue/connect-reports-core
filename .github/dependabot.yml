@@ -10,6 +10,11 @@ updates:
       default-days: 7
     # Room for the major updates that come as their own pull requests, next to the monthly group.
     open-pull-requests-limit: 5
+    ignore:
+      # setuptools 82 dropped pkg_resources, which the tests' fs package still imports. setuptools is
+      # only a test dependency here, as is fs. Drop this when the tests no longer use fs.
+      - dependency-name: "setuptools"
+        versions: [">=82"]
     groups:
       python-dependencies:
         applies-to: version-updates
