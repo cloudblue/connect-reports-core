@@ -10,7 +10,7 @@ This library is reponsible for validation of reports definition, choosing of ren
 
 ## Install
 
-`Connect Reports Core` requires python 3.10 or later and has the following dependencies:
+`Connect Reports Core` requires python 3.11 or later and has the following dependencies:
 
 * openpyxl >=2.5.14
 * WeasyPrint >=70,<71
