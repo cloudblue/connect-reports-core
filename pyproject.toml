@@ -36,7 +36,7 @@ kaleido = "0.2.1"
 [tool.poetry.group.test.dependencies]
 ipython = "^9"
 pytest = ">=9.0.3"
-pytest-cov = ">=2.10.1,<7"
+pytest-cov = ">=2.10.1,<8"
 pytest-mock = "^3.14"
 coverage = {extras = ["toml"], version = ">=5.3,<8"}
 flake8 = ">=3.8,<8"
